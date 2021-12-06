@@ -1,0 +1,4 @@
+- https://github.com/djgould/jwt-bff-auth-example/blob/main/frontend/pages/api/login.ts
+- https://www.devgould.com/jwt-authentication-with-nextjs-bff-backend-for-frontend/
+- https://levelup.gitconnected.com/secure-jwts-with-backend-for-frontend-9b7611ad2afb
+- 
