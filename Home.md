@@ -9,3 +9,7 @@ JWK validation:
 - https://github.com/jfbilodeau/jwks-client
 
 - Reference only: https://fast-endpoints.com/wiki/Get-Started.html
+
+Axum:
+- We might build something like: https://github.dev/TatriX/realworld-rust-rocket
+- Or maybe petclinic like: https://github.com/wasmCloud/examples/tree/main/petclinic/actors/clinicapi
