@@ -13,3 +13,6 @@ JWK validation:
 Axum:
 - We might build something like: https://github.dev/TatriX/realworld-rust-rocket
 - Or maybe petclinic like: https://github.com/wasmCloud/examples/tree/main/petclinic/actors/clinicapi
+- Project structure:
+  - https://github.com/revoltchat/delta
+  - https://github.com/vv9k/dockeye
