@@ -2,3 +2,5 @@
 - https://www.devgould.com/jwt-authentication-with-nextjs-bff-backend-for-frontend/
 - https://levelup.gitconnected.com/secure-jwts-with-backend-for-frontend-9b7611ad2afb
 - 
+
+- Reference only: https://fast-endpoints.com/wiki/Get-Started.html
