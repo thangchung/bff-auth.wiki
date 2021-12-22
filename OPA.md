@@ -1,0 +1,2 @@
+- OPA API: https://github.com/kenfdev/opa-api-auth-go/blob/add-opa/gateway/policy.go
+- OPA and cosign: https://github.com/developer-guy/container-image-sign-and-verify-with-cosign-and-opa/blob/master/README.md
