@@ -1,3 +1,10 @@
+BFF Auth:
+- https://www.scottbrady91.com/oauth/delegation-patterns-for-oauth-20
+- https://curity.io/blog/token-handler-the-single-page-applications-new-bff/
+- https://blog.duendesoftware.com/posts/20210326_bff/
+- OPA and BFF Auth: https://curity.io/resources/learn/opa-integration/
+- Blazor: https://damienbod.com/2021/12/06/blazor-wasm-hosted-in-asp-net-core-templates-with-azure-b2c-and-azure-ad-authentication-using-backend-for-frontend-bff/
+
 - https://github.com/djgould/jwt-bff-auth-example/blob/main/frontend/pages/api/login.ts
 - https://www.devgould.com/jwt-authentication-with-nextjs-bff-backend-for-frontend/
 - https://levelup.gitconnected.com/secure-jwts-with-backend-for-frontend-9b7611ad2afb
@@ -19,6 +26,7 @@ Axum:
 - Project structure:
   - https://github.com/programatik29/axum-server <-consider to see can we use it?
   - https://github.com/AscendingCreations/AxumSqlxSessionAuth
+  - https://github.com/linux-china/axum-demo/blob/master/src/main.rs
   - https://github.com/revoltchat/delta
   - https://github.com/vv9k/dockeye
   - https://github.com/roapi/roapi
