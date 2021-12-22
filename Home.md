@@ -3,4 +3,7 @@
 - https://levelup.gitconnected.com/secure-jwts-with-backend-for-frontend-9b7611ad2afb
 - 
 
+JWK validation:
+- https://docs.rs/alcoholic_jwt/latest/alcoholic_jwt/
+
 - Reference only: https://fast-endpoints.com/wiki/Get-Started.html
