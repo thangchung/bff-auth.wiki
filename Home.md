@@ -13,7 +13,21 @@ JWK validation:
 Axum:
 - We might build something like: https://github.dev/TatriX/realworld-rust-rocket
 - Or maybe petclinic like: https://github.com/wasmCloud/examples/tree/main/petclinic/actors/clinicapi
+- Tutorials
+  - https://github.com/programatik29/axum-tutorial/blob/master/README.md
+  - 
 - Project structure:
+  - https://github.com/AscendingCreations/AxumSqlxSessionAuth
   - https://github.com/revoltchat/delta
   - https://github.com/vv9k/dockeye
   - https://github.com/roapi/roapi
+
+Fiber:
+- Tutorials
+  - https://www.geeksforgeeks.org/interfaces-in-golang/
+  - https://golangbyexample.com/
+  - https://yourbasic.org/golang/#go-gotchas
+  - https://dev.to/koddr/build-a-restful-api-on-go-fiber-postgresql-jwt-and-swagger-docs-in-isolated-docker-containers-475j
+- Source codes;
+  - https://github.com/firebase007/go-rest-api-with-fiber
+  - https://github.com/zyedidia/generic/blob/master/queue/README.md
