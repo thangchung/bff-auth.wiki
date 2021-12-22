@@ -5,5 +5,7 @@
 
 JWK validation:
 - https://docs.rs/alcoholic_jwt/latest/alcoholic_jwt/
+- https://github.com/nhynes/jwk-rs
+- https://github.com/jfbilodeau/jwks-client
 
 - Reference only: https://fast-endpoints.com/wiki/Get-Started.html
