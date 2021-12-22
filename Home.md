@@ -17,6 +17,7 @@ Axum:
   - https://github.com/programatik29/axum-tutorial/blob/master/README.md
   - 
 - Project structure:
+  - https://github.com/programatik29/axum-server <-consider to see can we use it?
   - https://github.com/AscendingCreations/AxumSqlxSessionAuth
   - https://github.com/revoltchat/delta
   - https://github.com/vv9k/dockeye
