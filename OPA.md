@@ -1,2 +1,4 @@
 - OPA API: https://github.com/kenfdev/opa-api-auth-go/blob/add-opa/gateway/policy.go
+- OPA with nodejs and front-end (wasm approach): https://pongzt.com/post/opa-intro/
 - OPA and cosign: https://github.com/developer-guy/container-image-sign-and-verify-with-cosign-and-opa/blob/master/README.md
+- We might use in Dapr as well: https://docs.dapr.io/reference/components-reference/supported-middleware/middleware-opa/
