@@ -41,4 +41,7 @@ Fiber:
   - https://github.com/firebase007/go-rest-api-with-fiber
   - https://github.com/zyedidia/generic/blob/master/queue/README.md
 
+Serverless stacks:
+- https://blog.polyhaven.com/how-we-handle-80tb-and-5m-page-views-a-month-for-under-400/
+
 gVisor vs Ignite + Firecracker: https://stackoverflow.com/questions/56996602/what-is-the-difference-between-ignite-and-gvisor-in-terms-of-their-use-case
