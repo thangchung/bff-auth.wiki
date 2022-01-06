@@ -43,5 +43,7 @@ Fiber:
 
 Serverless stacks:
 - https://blog.polyhaven.com/how-we-handle-80tb-and-5m-page-views-a-month-for-under-400/
+  - front-end: nextjs (vercel)
+  - backend: nodejs
 
 gVisor vs Ignite + Firecracker: https://stackoverflow.com/questions/56996602/what-is-the-difference-between-ignite-and-gvisor-in-terms-of-their-use-case
