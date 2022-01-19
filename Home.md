@@ -47,3 +47,9 @@ Serverless stacks:
   - backend: nodejs
 
 gVisor vs Ignite + Firecracker: https://stackoverflow.com/questions/56996602/what-is-the-difference-between-ignite-and-gvisor-in-terms-of-their-use-case
+
+We might write an article about how can we do authentication with this repo
+
+![](https://miro.medium.com/max/875/1*eRtzSRV6P9RXuGGt1R6sBQ.png)
+
+just like https://medium.com/ballerina-techblog/securing-microservices-with-jwt-a16b738b110f
